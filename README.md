@@ -6,6 +6,10 @@ Metrics and log collection for small Python services, with a hosted dashboard UI
 
 **Last updated:** 2026-07-27
 
+## Screenshots
+
+![Dashboard overview](docs/screenshot.png)
+
 ## What this solves
 
 - A **Python SDK** that sends metrics and logs over HTTP (fire-and-forget; failures do not break your app).
